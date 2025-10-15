@@ -1,3 +1,2 @@
-# Test-Repository
-This is Test Repositpory
-This a new edit from my local computer.
+# My Very First Repo
+Anik is an Awesome Teacher! I will leave him a nice Review?
